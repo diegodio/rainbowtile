@@ -363,7 +363,7 @@ class _Hud extends StatelessWidget {
               ),
               Expanded(
                 child: Text(
-                  'Fase ${color.label}',
+                  color.label,
                   style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: color.dark),
                   overflow: TextOverflow.ellipsis,
                 ),
